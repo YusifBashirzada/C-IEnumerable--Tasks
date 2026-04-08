@@ -1,0 +1,14 @@
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.AssemblyInfoInputs.cache
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.AssemblyInfo.cs
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.csproj.CoreCompileInputs.cache
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\bin\Debug\net8.0\IEnumerable Login.exe
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\bin\Debug\net8.0\IEnumerable Login.deps.json
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\bin\Debug\net8.0\IEnumerable Login.runtimeconfig.json
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\bin\Debug\net8.0\IEnumerable Login.dll
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\bin\Debug\net8.0\IEnumerable Login.pdb
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.dll
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\refint\IEnumerable Login.dll
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.pdb
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\IEnumerable Login.genruntimeconfig.cache
+C:\Users\Classtime.PC_6_213_9\Desktop\C-IEnumerable--Tasks\IEnumerable Login\obj\Debug\net8.0\ref\IEnumerable Login.dll

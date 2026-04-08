@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|c:\\users\\classtime.pc_6_213_9\\desktop\\c-ienumerable--tasks\\ienumerable login\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|c:\\users\\classtime.pc_6_213_9\\desktop\\c-ienumerable--tasks\\ienumerable login\\services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|solutionrelative:services\\userservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|c:\\users\\classtime.pc_6_213_9\\desktop\\c-ienumerable--tasks\\ienumerable login\\services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|solutionrelative:services\\orderservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|c:\\users\\classtime.pc_6_213_9\\desktop\\c-ienumerable--tasks\\ienumerable login\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|c:\\users\\classtime.pc_6_213_9\\desktop\\c-ienumerable--tasks\\ienumerable login\\enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2F679783-646D-4EDB-B7F5-8C20B0140C8A}|IEnumerable Login.csproj|solutionrelative:enums\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:20:40.959Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Enums\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "Enums\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Enums\\OrderStatus.cs",
+              "RelativeToolTip": "Enums\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:25:46.765Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "OrderServices.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Services\\OrderServices.cs",
+              "RelativeDocumentMoniker": "Services\\OrderServices.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Services\\OrderServices.cs",
+              "RelativeToolTip": "Services\\OrderServices.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:17:38.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserServices.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Services\\UserServices.cs",
+              "RelativeDocumentMoniker": "Services\\UserServices.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Services\\UserServices.cs",
+              "RelativeToolTip": "Services\\UserServices.cs",
+              "ViewState": "AgIAABcAAAAAAAAAAAAwwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T09:21:24.242Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Classtime.PC_6_213_9\\Desktop\\C-IEnumerable--Tasks\\IEnumerable Login\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T08:09:31.057Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
